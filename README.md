@@ -49,7 +49,7 @@ I work with programming languages, modern frameworks, databases, and cloud techn
 ## Connect With Me
 
 - **Email:** [luismartinaquino1@gmail.com](mailto:luismartinaquino1@gmail.com)
-- **LinkedIn:** [Luis Martin S. Aquino](https://www.linkedin.com/in/luis-martin-aquino-38354a329/)
+- **LinkedIn:** [Luis Martin Aquino](https://www.linkedin.com/in/luis-martin-aquino-38354a329/)
 - **GitHub:** [@codewithluis](https://github.com/AquinoLuisMartin)
 
 ---
